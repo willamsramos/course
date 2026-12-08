@@ -5,6 +5,7 @@ import java.util.Scanner;
 
 import entities.Employee;
 
+// Programa que lê os dados de um funcionário e aplica aumento salarial
 public class ProgramPi {
   public static void main(String[] args) {
     Locale.setDefault(Locale.US);
@@ -12,6 +13,7 @@ public class ProgramPi {
     
     Employee func = new Employee();
     
+    // Lê nome, salário bruto e imposto
     System.out.print("Nome: ");
     func.name = sc.nextLine();
     System.out.print("Salário bruto: ");
@@ -22,6 +24,7 @@ public class ProgramPi {
     System.out.println();
     System.out.println("Funcionário: " + func);
     System.out.println();
+    // Aplica o percentual sobre o salário bruto
     System.out.print("Qual percentual de aumento salarial? ");
     double percentual = sc.nextDouble();
     func.increaseSalary(percentual);

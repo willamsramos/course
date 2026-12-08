@@ -5,6 +5,7 @@ import java.util.Scanner;
 
 import entities.Student;
 
+// Programa que lê as notas de um aluno e informa se ele foi aprovado
 public class ProgramStudent {
 
   public static void main(String[] args) {
@@ -13,6 +14,7 @@ public class ProgramStudent {
 
     Student aluno = new Student();
 
+    // Lê o nome e as três notas
     System.out.print("Nome: ");
     aluno.name = teclado.nextLine();
 
@@ -27,6 +29,7 @@ public class ProgramStudent {
 
     System.out.println("NOTA FINAL: " + String.format("%.2f", aluno.finalGrade()));
 
+    // Aprovação exige nota final de pelo menos 60
     if (aluno.finalGrade() < 60) {
       System.out.println("REPROVADO");
       System.out.println(

@@ -5,6 +5,7 @@ import java.util.Scanner;
 
 import util.CalculadoraPi;
 
+// Programa que calcula circunferência e volume a partir do raio
 public class ProgramRaio {
 
   public static void main(String[] args) {
@@ -15,6 +16,7 @@ public class ProgramRaio {
     System.out.print("Digite o raio: ");
     double raio = sc.nextDouble();
 
+    // Usa os métodos estáticos e a constante PI da classe utilitária
     double c = CalculadoraPi.circunferencia(raio);
 
     double v = CalculadoraPi.volume(raio);

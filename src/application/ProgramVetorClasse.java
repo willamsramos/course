@@ -6,12 +6,14 @@ import java.util.Locale;
 import java.util.Scanner;
 
 
+// Programa que lê produtos e calcula o preço médio
 public class ProgramVetorClasse {
   static void main() {
 
     Locale.setDefault(Locale.US);
     Scanner sc = new Scanner(System.in);
 
+    // Cria um vetor de produtos e preenche nome e preço
     int n = sc.nextInt();
     Product[] vect = new Product[n];
 
@@ -22,6 +24,7 @@ public class ProgramVetorClasse {
       vect[i] = new Product(name, price);
     }
 
+    // Soma os preços e divide pela quantidade de produtos
     double sum = 0.0;
     for (int i = 0; i < vect.length; i++) {
       sum += vect[i].getPrice();

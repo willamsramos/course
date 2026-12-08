@@ -6,6 +6,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Scanner;
 
+// Programa que cadastra funcionários e aplica aumento salarial por id
 public class ProgramSalary {
   static void main() {
     Locale.setDefault(Locale.US);
@@ -13,6 +14,7 @@ public class ProgramSalary {
 
     List<EmployeeRegistered> list = new ArrayList<>();
 
+    // Lê a quantidade e os dados de cada funcionário
     System.out.print("Quantos funcionários serão cadastrados? ");
     int n = sc.nextInt();
 
@@ -32,6 +34,7 @@ public class ProgramSalary {
       list.add(new EmployeeRegistered(id, name, salary));
     }
 
+    // Procura o funcionário pelo id e aplica o percentual de aumento
     System.out.print("Insira o ID do funcionário que receberá um aumento salarial:");
     int id = sc.nextInt();
 
@@ -49,6 +52,7 @@ public class ProgramSalary {
       System.out.println("Id não encontrado!");
     }
 
+    // Imprime a lista atualizada
     System.out.println("Lista de Funcionários");
     for (EmployeeRegistered e : list) {
       System.out.println(e);

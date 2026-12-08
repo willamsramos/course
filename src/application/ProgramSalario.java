@@ -5,6 +5,7 @@ import util.CalculadoraSalario;
 import java.util.Locale;
 import java.util.Scanner;
 
+// Programa que calcula o salário líquido descontando o INSS
 public class ProgramSalario {
   public static void main(String[] args) {
     Locale.setDefault(Locale.US);

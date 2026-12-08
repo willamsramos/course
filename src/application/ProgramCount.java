@@ -5,6 +5,7 @@ import entities.Account;
 import java.util.Locale;
 import java.util.Scanner;
 
+// Programa que abre uma conta, faz um depósito e um saque
 public class ProgramCount {
   public static void main(String[] args) {
 
@@ -12,6 +13,7 @@ public class ProgramCount {
     Scanner sc = new Scanner(System.in);
     Account account;
 
+    // Lê número, titular e, se houver, o depósito inicial
     System.out.print("Digite o número da conta: ");
     int numero = sc.nextInt();
     System.out.print("Digite o titular da conta: ");
@@ -31,6 +33,7 @@ public class ProgramCount {
     System.out.println("Dados da conta: ");
     System.out.println(account);
 
+    // Realiza um depósito e mostra a conta atualizada
     System.out.println();
     System.out.print("Insira o valor do depósito: ");
     double valorDeposito = sc.nextDouble();
@@ -38,6 +41,7 @@ public class ProgramCount {
     System.out.println("Dados atualizados da conta: ");
     System.out.println(account);
 
+    // Realiza um saque (com taxa) e mostra a conta atualizada
     System.out.println();
     System.out.print("Insira um valor de retirada: ");
     double valorRetirada = sc.nextDouble();

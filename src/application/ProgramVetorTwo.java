@@ -3,6 +3,7 @@ package application;
 import java.util.Locale;
 import java.util.Scanner;
 
+// Programa que lê números inteiros e imprime apenas os negativos
 public class ProgramVetorTwo {
   static void main() {
 
@@ -19,6 +20,7 @@ public class ProgramVetorTwo {
       vet[i] = sc.nextInt();
     }
 
+    // Percorre o vetor e mostra somente os valores menores que zero
     System.out.println("NUMERO NEGATIVOS");
     for (int i = 0; i < n; i++) {
       if (vet[i] < 0) {
